@@ -10,9 +10,9 @@ public class SnakeGame extends JFrame{
         pack();//refresh the frame even if the frame is open.
         
         
-        setSize(300,300);
 //        setLocation(700,100);
         setLocationRelativeTo(null);
+        setResizable(false);
         setVisible(true); //give us the frame       
     }
 
